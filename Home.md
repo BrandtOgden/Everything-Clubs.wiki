@@ -1,1 +1,1 @@
-![Lean Canvas Business Model](https://github.com/BrandtOgden/CSC305Team225/blob/main/src/LeanCanvasFinal.2.png)
+![Logo](https://github.com/BrandtOgden/CSC305Team225/blob/main/src/Logo.png)
