@@ -7,7 +7,7 @@ EverythingClubs is a versatile and dynamic application which assists administrat
 
 ## Full-Stack Diagram
 ## Database Schema
-![Logo](https://github.com/BrandtOgden/CSC305Team225/blob/main/src/DB Schema.png)
+![Logo](https://github.com/BrandtOgden/CSC305Team225/blob/main/src/DBSchema.png)
 
 ## App Screens and Descriptions of Blocks
 
