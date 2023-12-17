@@ -1,5 +1,5 @@
 ![Logo](https://github.com/BrandtOgden/CSC305Team225/blob/main/src/Logo.png)
-##Login Screen
+## Login Screen
 ![Logo](https://github.com/BrandtOgden/CSC305Team225/blob/main/src/Login1.png)
 ![Logo](https://github.com/BrandtOgden/CSC305Team225/blob/main/src/Login2.png)
 ![Logo](https://github.com/BrandtOgden/CSC305Team225/blob/main/src/Landing1.png)
