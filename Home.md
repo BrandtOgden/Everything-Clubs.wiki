@@ -21,6 +21,18 @@
 ![Logo](https://github.com/BrandtOgden/CSC305Team225/blob/main/src/ListMembers1.png)
 ![Logo](https://github.com/BrandtOgden/CSC305Team225/blob/main/src/EventPlanner1.png)
 ![Logo](https://github.com/BrandtOgden/CSC305Team225/blob/main/src/EventPlanner2.png)
+![Logo](https://github.com/BrandtOgden/CSC305Team225/blob/main/src/EventViewer1.png)
+![Logo](https://github.com/BrandtOgden/CSC305Team225/blob/main/src/EventViewer2.png)
+![Logo](https://github.com/BrandtOgden/CSC305Team225/blob/main/src/SendNotif1.png)
+![Logo](https://github.com/BrandtOgden/CSC305Team225/blob/main/src/ClubForum1.png)
+![Logo](https://github.com/BrandtOgden/CSC305Team225/blob/main/src/ClubForum2.png)
+![Logo](https://github.com/BrandtOgden/CSC305Team225/blob/main/src/ExecForum1.png)
+
+
+
+
+
+
 
 
 
