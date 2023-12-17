@@ -6,6 +6,8 @@ MindMaster supports students who cannot afford subscription based flash or stude
 EverythingClubs is a versatile and dynamic application which assists administrators of clubs and groups to more efficiently manage their organization. Fields of management vary from financial capabilities to Calendar event planning, ensuring the seamless operation of one’s club that EverythingClubs strives to help achieve.  Along with the forum feature as well as the direct messaging features, EverythingClubs aims to create an environment of healthy communication between group members, organized finances, and a communal calendar to ensure everyone is in the loop!
 
 ## Full-Stack Diagram
+![Logo](https://github.com/BrandtOgden/CSC305Team225/blob/main/src/FullStackDiagram.png)
+
 ## Database Schema
 ![Logo](https://github.com/BrandtOgden/CSC305Team225/blob/main/src/DBSchema.png)
 
