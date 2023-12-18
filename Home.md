@@ -55,30 +55,52 @@ If the user presses the “Cancel”, they will be returned to the Landing Page.
 ![Logo](https://github.com/BrandtOgden/CSC305Team225/blob/main/src/IndivClub6.png)
 ![Logo](https://github.com/BrandtOgden/CSC305Team225/blob/main/src/IndivClub7.png)
 
+The initial block of code determines the User Interface by the status of the User within the club (i.e. Owner, Executive, Member).  The user will also be presented with a settings capability based on the same status, seeing the appropriate button for their rank in the Club (established as OwnerSettingsGroup, ExecSettingsGroup, and MemberSettingsGroup respectively).  The Confirm Settings function operates on a numerical system of 0-9, with 0 canceling the editing, 1 allowing the member to leave the Club, 2 allows a executive or owner to change the name of the club, 3 allows for a change of the Club description, 4 allows for a change of profile, 5 removes members, 6 promotes members, 7 demotes members, 8 changes owner, and 9 dissolves club (Seeing as if an owner wanted to leave, the club would be disbanded).  The Sort function ensures that the userID index remains organized, for if a member leaves the group, it leaves a gap in the index, so this function will concatenate the UserID’s higher than the gap down one index.  The following functions ensure each button passes its own value to one function which controls which settings button was pressed and therefore the action to be taken, with the confirm button ensuring the user is taking the correct action.
 
 
 ### List of Members
 ![Logo](https://github.com/BrandtOgden/CSC305Team225/blob/main/src/ListMembers1.png)
 
+This_Club is a shortcut to get the current Club, instead of having to use /ClubID.  getMaxID finds the maximum index to establish how many possible members there are to display.  LM1List handles the event of the user clicking the button and updates internal variables accordingly.  The App variables selected ID is a representation of the state of which group is being shown, so if null, the first group is being shown, if 1, the second group is shown, and when the selected ID changes, the view is updated to match the variable.  Back button function simply returns the user to the previous screen.  getMemberProperty retrieves a member property from the database.  update1 allows the most recent version of a Club to be edited with newest updates before it is displayed again.  update2 retrieves the Member object from Firebase with the UserID to get the selected property.
+
+
 ### Event Planner
 ![Logo](https://github.com/BrandtOgden/CSC305Team225/blob/main/src/EventPlanner1.png)
 ![Logo](https://github.com/BrandtOgden/CSC305Team225/blob/main/src/EventPlanner2.png)
+
+The initial function ensures that when the Event Planner (EP) screen is opened, if there are no existing events, then there will be a cloud variable (NewEventID) created for a new event.  checkInputs assures that all inputs into a new event entry are valid, and if not, will void the event.  The time and location switch functions allow the user to input new values into the respective variable.  The cancel function will navigate the user to the Individual Club Page.  The create function first checks the validity of the user’s variable inputs, ensuring the inputs are existent, warning the user “Fill out all fields before continuing” if the inputs are invalid, then creates a new event with the parameters the user has selected (time & location).
+
 
 ### Event Viewer
 ![Logo](https://github.com/BrandtOgden/CSC305Team225/blob/main/src/EventViewer1.png)
 ![Logo](https://github.com/BrandtOgden/CSC305Team225/blob/main/src/EventViewer2.png)
 
+The initialization of the app variables EventList sets the list as empty, prepared to receive the events from the database.  When the Event Viewer page is opened, the function retrieves all available properties from the database and displays them accordingly and in an organized manner, repeating this process until the list has iterated to 0.  The Event List’s text item’s are then set to the app variable EventList.
+
+
 ### Send Notification
 ![Logo](https://github.com/BrandtOgden/CSC305Team225/blob/main/src/SendNotif1.png)
+
+The variable membersCounter is created to index the message chain the user has created, with the Previous button indexing to the previous message, and the Next button the next message, and the Cancel button navigating to the Individual Club Page.  updateLabel ensures that the recipient of the User’s message is being presented with the most recently updated Name, retrieving the property from the database and displaying it.  The Send Button function ensures that the message input is being sent to the correct recipient, retrieving the number of the recipient from the database and matching it with the correct index by utilizing the membersCounter variable.  The final function checks the membersCounter index to establish the visibility of the Previous and Next buttons, because if the user has not yet sent a message there would be no previous or next message chain to be redirected to.
+
 
 ### Club-Wide Forum
 ![Logo](https://github.com/BrandtOgden/CSC305Team225/blob/main/src/ClubForum1.png)
 ![Logo](https://github.com/BrandtOgden/CSC305Team225/blob/main/src/ClubForum2.png)
 
+The first function establishes the user’s view of the existing conversation between other members, retrieving the properties from the database and presenting them in a list format.  The Back button will navigate the User to the Individual Club Page.  The final function first determines whether the Users message is empty or not, and if valid, incorporates the most recent message into the cloud variable ClubForum.
+
+
 ### Executive Forum
 ![Logo](https://github.com/BrandtOgden/CSC305Team225/blob/main/src/ExecForum1.png)
 ![Logo](https://github.com/BrandtOgden/CSC305Team225/blob/main/src/ExecForum2.png)
 
+Same structure and syntax as ClubForum, though variables are specified for Executive viewing and messaging.
+
+
 ### Sign-Out Screen
 ![Logo](https://github.com/BrandtOgden/CSC305Team225/blob/main/src/SignOut1.png)
 ![Logo](https://github.com/BrandtOgden/CSC305Team225/blob/main/src/SignOut2.png)
+
+Logs user out of Firebase and returns to Login Screen.
+
