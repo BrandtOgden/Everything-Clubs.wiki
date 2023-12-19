@@ -88,7 +88,7 @@ The variable membersCounter is created to index the message chain the user has c
 ![Logo](https://github.com/BrandtOgden/CSC305Team225/blob/main/src/ClubForum1.png)
 ![Logo](https://github.com/BrandtOgden/CSC305Team225/blob/main/src/ClubForum2.png)
 
-The first function establishes the user’s view of the existing conversation between other members, retrieving the properties from the database and presenting them in a list format.  The Back button will navigate the User to the Individual Club Page.  The final function first determines whether the Users message is empty or not, and if valid, incorporates the most recent message into the cloud variable ClubForum.
+The first function establishes the user’s view of the existing conversation between other members, retrieving the properties from the database and presenting them in a list format and displaying them using a list viewer element.  The Back button will navigate the User to the Individual Club Page.  The final function first determines whether the Users message is empty or not, and if valid, incorporates the most recent message into the cloud variable ClubForum. ClubForum is a string of text separated by the delimiter /d so all of the individual messages are separated by /d. When parsing this string all of the messages are put into a list by using this delimiter.
 
 
 ### Executive Forum
